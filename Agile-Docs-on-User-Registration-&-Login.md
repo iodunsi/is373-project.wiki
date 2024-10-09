@@ -29,3 +29,25 @@
   * **Story:** If I have a 2FA I want to receive a message with adequate time to check my phone/email and then type it 
  
   * **Story:** As an user if I forgot my password, I would want to press forgot password to email me a password reset link
+
+
+
+**Acceptance Criteria**
+
+* There should be a username and password validation and verification system in place. 
+* Usernames must be unique, passwords must meet specific criteria (numbers, special characters, capital letters, etc.)
+* Login page should allow users to login with their respective email or username and password.
+* If login fails, an error message indicating what the issue is should be displayed. (ex. Invalid email, username or password)
+* After a successful login, users should be met with a confirmation message (ex. “Welcome back”)
+* Feedback should be very clear about whether or not a username is already registered.
+* There should be a verification and validation system in place for email. (ex. [soandso@email.com](mailto:soandso@email.com)) 
+* The system should check if email is already registered. 
+* Feedback should tell the user if the email is inputted incorrectly, or already in use.
+* Validation should be simultaneous with typing, as soon as a user misses a @ in an email format, they should be alerted. Similarly, if a user is typing a password that is too short in length, an on screen message should tell them that “Password must be at least 8 characters” or something similar. 
+* After submission, feedback should be clearly displayed without wiping the form data clean.
+* After successful registration, the user must be met with a page with a confirmation message (ex. “Registration successful!”)
+* If 2FA is enabled users must receive a code with their preferred method, and have time to input the code to authenticate their login.
+* A “Forgot Password” link should automatically trigger an email with a password email link to the email address on file.
+
+
+
